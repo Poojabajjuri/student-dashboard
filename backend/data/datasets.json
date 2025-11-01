@@ -1,0 +1,74 @@
+{
+  "default": {
+    "name": "Default Dataset",
+    "filename": "data.csv",
+    "path": "default/data.csv",
+    "upload_date": "2024-01-01",
+    "rows": 0,
+    "columns": 0,
+    "is_default": true
+  },
+  "894ff82a": {
+    "name": "dataset_with_feedback.csv",
+    "filename": "dataset_894ff82a.csv",
+    "path": "uploaded/dataset_894ff82a.csv",
+    "upload_date": "2025-10-27 11:17",
+    "rows": 1194,
+    "columns": 16,
+    "is_default": false
+  },
+  "7b4106c3": {
+    "name": "dataset_with_feedback (1).csv",
+    "filename": "dataset_7b4106c3.csv",
+    "path": "uploaded/dataset_7b4106c3.csv",
+    "upload_date": "2025-10-27 11:40",
+    "rows": 1194,
+    "columns": 16,
+    "is_default": false
+  },
+  "dd3001ab": {
+    "name": "Copy of Dataset_feedback_exp.csv",
+    "filename": "dataset_dd3001ab.csv",
+    "path": "uploaded/dataset_dd3001ab.csv",
+    "upload_date": "2025-10-27 12:36",
+    "rows": 3189,
+    "columns": 17,
+    "is_default": false
+  },
+  "64b59d50": {
+    "name": "Copy of AirQuality & Health (1)(1).csv",
+    "filename": "dataset_64b59d50.csv",
+    "path": "uploaded/dataset_64b59d50.csv",
+    "upload_date": "2025-10-27 12:41",
+    "rows": 88489,
+    "columns": 12,
+    "is_default": false
+  },
+  "138c6620": {
+    "name": "students_2022_filled.csv",
+    "filename": "dataset_138c6620.csv",
+    "path": "uploaded/dataset_138c6620.csv",
+    "upload_date": "2025-10-27 13:39",
+    "rows": 200,
+    "columns": 9,
+    "is_default": false
+  },
+  "6e5e2d86": {
+    "name": "students_2021_filled.csv",
+    "filename": "dataset_6e5e2d86.csv",
+    "path": "uploaded/dataset_6e5e2d86.csv",
+    "upload_date": "2025-10-27 13:40",
+    "rows": 200,
+    "columns": 9,
+    "is_default": false
+  },
+  "4fbd90f4": {
+    "name": "students_2022_filled.csv",
+    "filename": "dataset_4fbd90f4.csv",
+    "path": "uploaded/dataset_4fbd90f4.csv",
+    "upload_date": "2025-10-28 16:38",
+    "rows": 200,
+    "columns": 9,
+    "is_default": false
+  }
+}
